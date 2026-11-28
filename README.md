@@ -17,12 +17,4 @@ Local-first AI tooling — desktop agents, plugins, and the glue around them.
 
 ---
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TQSY114514&show_icons=true&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&icon_color=2563eb&border_color=262626&border_radius=0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=TQSY114514&show_icons=true&bg_color=ffffff&title_color=0a0a0a&text_color=525252&icon_color=0052ff&border_color=e5e5e5&border_radius=0" />
-    <img alt="TQSY's GitHub Stats" height="165" src="https://github-readme-stats.vercel.app/api?username=TQSY114514&show_icons=true&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&icon_color=2563eb&border_color=262626&border_radius=0" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TQSY114514&layout=compact&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&border_color=262626&border_radius=0" />
-    <source media="(prefers-color-scheme: light)" srcset="
+p align="center">  <picture>    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=TQSY114514&role=OWNER%2CORGANIZATION_MEMBER&show_icons=true&count_private=true&bg_color=0A0D2B&title_color=DCE3FF&text_color=9AA6D4&icon_color=6E7FD6&border_radius=12&ring_color=9b59b6&border_color=2A3560">
