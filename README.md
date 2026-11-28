@@ -17,6 +17,13 @@ Local-first AI tooling — desktop agents, plugins, and the glue around them.
 
 ---
 
-p align="center"> 
-<picture>  
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=TQSY114514&role=OWNER%2CORGANIZATION_MEMBER&show_icons=true&count_private=true&bg_color=0A0D2B&title_color=DCE3FF&text_color=9AA6D4&icon_color=6E7FD6&border_radius=12&ring_color=9b59b6&border_color=2A3560
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=TQSY114514&role=OWNER%2CORGANIZATION_MEMBER&show_icons=true&count_private=true&bg_color=0A0D2B&title_color=DCE3FF&text_color=9AA6D4&icon_color=6E7FD6&border_radius=12&border_color=2A3560" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=TQSY114514&role=OWNER%2CORGANIZATION_MEMBER&show_icons=true&count_private=true&bg_color=F5F7FF&title_color=0A0D2B&text_color=3B4978&icon_color=4355B9&border_radius=12&border_color=D8DFEE" />
+  <img alt="TQSY's GitHub Stats" src="https://github-readme-stats-one-bice.vercel.app/api?username=TQSY114514&role=OWNER%2CORGANIZATION_MEMBER&show_icons=true&count_private=true&bg_color=0A0D2B&title_color=DCE3FF&text_color=9AA6D4&icon_color=6E7FD6&border_radius=12&border_color=2A3560" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=TQSY114514&role=OWNER%2CORGANIZATION_MEMBER&count_private=true&layout=compact&bg_color=0A0D2B&title_color=DCE3FF&text_color=9AA6D4&icon_color=6E7FD6&border_radius=12&border_color=2A3560" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=TQSY114514&role=OWNER%2CORGANIZATION_MEMBER&count_private=true&layout=compact&bg_color=F5F7FF&title_color=0A0D2B&text_color=3B4978&icon_color=4355B9&border_radius=12&border_color=D8DFEE" />
+  <img alt="Most Used Languages" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=TQSY114514&role=OWNER%2CORGANIZATION_MEMBER&count_private=true&layout=compact&bg_color=0A0D2B&title_color=DCE3FF&text_color=9AA6D4&icon_color=6E7FD6&border_radius=12&border_color=2A3560" />
+</picture>
