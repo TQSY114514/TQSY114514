@@ -11,11 +11,9 @@ AI 工具重度用户；缺什么，就自己造。<br>
 
 ## 项目
 
-**[Aether](https://github.com/TQSY114514/Aether)** — 本地优先的桌面端 AI 工程工作台（Electron + React/TypeScript），把模型盲评、项目工作区上下文与受控执行连成一条线。Arena 2.0 并发盲评并维护本地意图 ELO 榜，胜出 diff 一键落盘；执行侧采用 Plan / Act 二元门禁配写前快照与回滚，本地记忆与凭据全落地，零外部遥测。
+**[Aether](https://github.com/TQSY114514/Aether)** — 本地优先的桌面端 AI 工程工作台（Electron + React/TypeScript），把模型盲评、项目工作区上下文与受控执行连成一条线。Arena 2.0 并发盲评并维护本地意图 ELO 榜，胜出 diff 一键落盘；执行侧采用 Plan / Act 二元门禁配写前快照与回滚；输入框重写为 CodeMirror 6 并带幽灵补全，配权限规则面板与 LSP 语义雷达。本地记忆与凭据全落地，零外部遥测。
 
 **[dsh-ui-appearance](https://github.com/TQSY114514/dsh-ui-appearance)** — DeepSeek Harness 的外观定制插件：浅色 / 深色各存一套 6 色角色调色盘，多处不透明度与毛玻璃/背景模糊独立控制；三层背景架构支持上传、拖拽与 URL 加载，配色可导出 JSON 分享；纯官方扩展点实现，卸载即自动还原。
-
-**[baidu-search-plugin](https://github.com/TQSY114514/baidu-search-plugin)** — OpenClaw 的百度 AI 搜索 Provider，接入百度千帆 `v2/ai_search`，返回结构化检索结果。
 
 **[springy-cursor](https://github.com/TQSY114514/springy-cursor)** — 把 Neovide 风格的弹性光标拖尾搬进 VS Code。
 
